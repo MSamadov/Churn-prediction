@@ -116,3 +116,7 @@ plt.xlabel('Importance')
 plt.tight_layout()
 plt.savefig('feature_importance.png', dpi=120)
 plt.show()
+
+import joblib
+joblib.dump(rf_model, 'churn_model.pkl')
+joblib.dump(X_train.columns.tolist(), 'model_columns.pkl')

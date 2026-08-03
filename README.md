@@ -33,6 +33,14 @@ New customers on month-to-month contracts, paying by electronic check, are the h
 
 Python, pandas, scikit-learn, matplotlib
 
+## Live demo
+
+Run the interactive prediction app locally:
+\`\`\`bash
+streamlit run app.py
+\`\`\`
+Enter a customer's details and get a live churn prediction with probability.
+
 ## How to run
 
 ```bash
